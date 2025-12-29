@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "VYOR 바이오르 바디로션",
+    "price" : "84000", 
+    "gallon" : "500ml",
+    "image": "imgs/thum_img_body_lotion.jpg",
+    "desc": "Watered Soil - 도시 속에서 만나는 촉촉한 흙 향기\nNMN이 피부에 활력과 생기를 더하며 영양감 제공"
+  },
+  {
+    "id": 2,
+    "title": "VYOR 바이오르 바디워시",
+    "price" : "65000", 
+    "gallon" : "500ml",
+    "image": "imgs/thum_img_body_wash.jpg",
+    "desc": "Watered Soil - 도시 속에서 만나는 촉촉한 흙 향기\n부드러운 거품으로 피부자극 없이 순하게 세정"
+  },
+  {
+    "id": 3,
+    "title": "VYOR 바이오르 샴푸",
+    "price" : "61000", 
+    "gallon" : "500ml",
+    "image": "imgs/thum_img_shampoo.jpg",
+    "desc": "Watered Soil - 빗물 머금은 흙 내음처럼\n두피와 모발에 생기 부여, 부드러운 거품으로 두피를 편안하게 클렌징"
+  },
+  {
+    "id": 4,
+    "title": "VYOR 바이오르 트리트먼트",
+    "price" : "68000", 
+    "gallon" : "500ml",
+    "image": "imgs/thum_img_treatment.jpg",
+    "desc": "Watered Soil - 빗물 머금은 흙 내음처럼\n집중 영양으로 손상 모발에 탄력과 윤기 케어"
+  },
+  {
+    "id": 5,
+    "title": "VYOR 바이오르 크림스킨",
+    "price" : "64000", 
+    "gallon" : "300ml",
+    "image": "imgs/thum_img_skin.jpg",
+    "desc": "Watered Soil - 도시 속의 자연의 향\n피부에 생기를 채우고 수분을 부드럽게 전달"
+  },
+  {
+    "id": 6,
+    "title": "VYOR 바이오르 크림 에멀젼",
+    "price" : "69000", 
+    "gallon" : "300ml",
+    "image": "imgs/thum_img_emulsion.jpg",
+    "desc": "Watered Soil - 도시 속의 자연의 향\n피부 속까지 영양을 채워 건강한 윤기를 선사"
+  }
+]

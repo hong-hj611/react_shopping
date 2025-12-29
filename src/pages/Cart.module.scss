@@ -1,0 +1,105 @@
+@use '../assets/scss/mixin'as m;
+@use '../assets/scss//var' as v;
+
+.message {
+  // text-align: center;
+  margin: 0 auto;
+}
+h1 {
+  text-align: center;
+}
+.cart {
+  @include m.flex-center;
+  justify-content: space-between;
+  width: 90%;
+  height: 100%;
+  margin: 0 auto;
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    
+
+    .product {
+      width: 450px;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border: 1px solid #aaa;
+      border-radius: v.$radius;
+      padding: 20px;
+
+      img {
+        width: 150px;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .info {
+        @include m.flex-column-center;
+        justify-content: start;
+        // gap: v.$gap;
+        }
+        .btnOutbox {
+            @include m.flex-center;
+            gap: v.$gap;
+            margin-bottom: 20px;
+            
+            button {
+              background-color: #fff;
+              font-size: 14px;
+              font-weight: bold;
+              border-radius: 5px;
+              width: 25px;
+              height: 25px;
+              cursor: pointer;
+            }
+            button:first-child {
+              border: 1px solid rgb(255, 85, 187);
+            }
+            button:last-child {
+              border: 1px solid #6d70ff;
+            }
+          }
+          .delBtn {
+            padding: 4px 25px;
+            background-color: #000;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+          }   
+      
+    }
+  }
+
+  .total {
+    padding: 30px 30px 30px 50px;
+    @include m.flex-column-center;
+    align-items: end;
+    gap: 10px;
+    height: 100%;
+    border: 1px solid #ccc;
+
+    button {
+      padding: 4px 25px;
+      background-color: #000;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 500px;
+      right: 100px;
+      bottom: 1px;
+      height: 2px;
+      border-radius: 2px;
+      background-color: #333;
+    }
+  }
+}

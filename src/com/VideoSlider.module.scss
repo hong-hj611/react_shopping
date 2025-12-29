@@ -1,0 +1,58 @@
+@use '../assets/scss/mixin' as m;
+@use '../assets/scss/var' as v;
+.videoslider {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000;
+  overflow: hidden;
+  @include m.flex-center;
+
+  video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    z-index: 1;
+    object-fit: cover;
+  }
+  .overlay {
+    z-index: 10;
+    position: absolute;
+    top: 60%;
+    left: 10%;
+    // width: 800px;
+    // height: 300px;
+    @include m.flex-column-center ;
+    align-items: start;
+    backdrop-filter: blur(1.1px);
+    color: #fff;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeUp 1s ease-out forwards 0.3s;
+    // 1초를 기준으로 forwards 후 0.3s내에 애니메이션 적용 
+
+    .title {
+      font-size: clamp(16px, 6vw, 60px); 
+      text-shadow: v.$shadow-hard;
+      letter-spacing: 0.2px;
+      line-height: 1.2;
+      // 자간 기본값 0.
+    }
+    .subtitle {
+      font-size: clamp(12px, 3vw, 20px);
+      text-shadow: v.$shadow-soft;
+      line-height: 1.2;
+    }
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

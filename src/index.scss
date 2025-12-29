@@ -1,0 +1,26 @@
+@use './assets/scss/var' as v;
+@use './assets/scss/mixin' as m;
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, "Noto SansKR" , sans-serif;
+  background-color: #fff;
+  color: #222;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a {
+  color: inherit;
+  // 부모색 가져감
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
