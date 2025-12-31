@@ -39,14 +39,14 @@ const Contact = () => {
                         <textarea></textarea>
                     </div>
 
-                    <div id="conBtnTxt">
+                    <div id="conBtnTxt" className={styles.conBtnTxt}>
                         <p>Inquiry</p> 
                         <span><img src="imgs/btnMore_arr2.png" alt="화살표"/></span>
                     </div>
                 </div>
 
                 {/* <!-- 빈박스 --> */}
-                <div className={styles.con2_bottomBox}></div>
+                {/* <div className={styles.con2_bottomBox}></div> */}
             </div>
         </section>
 

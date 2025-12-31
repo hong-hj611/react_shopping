@@ -12,7 +12,7 @@ const Navbar = () => {
   ]
   return (
     <header className={styles.header}>
-      <div className={styles.logo}><img src="./imgs/logo2.png" alt="로고" /></div>
+      <div className={styles.logo}><img src="imgs/logo2.png" alt="로고" /></div>
       <nav className={styles.nav}>
         <ul className={styles.menuList} >
           {

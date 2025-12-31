@@ -11,12 +11,9 @@
   width: 100%;
 
   h1 {
-      font-size: 4rem;
+      font-size: clamp(30px, 4vw, 50px);
       font-family: "Cormorant";
       margin-bottom: -10px;
-      // opacity: 0;
-      // transform: translateX(-300px);
-      // transition: all 0.5s ease;
     }
 }
 
@@ -108,28 +105,30 @@
     }
   }
 
-  .con2_RightBox > #conBtnTxt {
-    width: 90%;
+  .conBtnTxt {
+    width: 30%;
     height: 50px;
     font-size: 18px;
     font-weight: bold;
-    text-align: center;
+    text-align: right;
     font-family: "Cormorant Garamond", serif;
     margin-top: 50px;
     cursor: pointer;
     display: flex;
+    // background-color: gold;
 
-    .span {
-      font-size: 15px;
+    span {
+      font-size: 12px;
       font-weight: lighter;
       border: 1px solid #000;
       border-radius: 50%;
-      padding: 15px;
+      margin-left: 10px;
+      cursor: pointer;
 
-      .span:hover {
-        background-color: #000;
-        color: #fff;
-        cursor: pointer;
+      &:hover {
+        background-color: v.$sub-color;
+        border: none;
+        
       }
       img {
         text-align: center;

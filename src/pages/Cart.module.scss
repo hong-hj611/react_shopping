@@ -1,12 +1,25 @@
 @use '../assets/scss/mixin'as m;
 @use '../assets/scss//var' as v;
 
+
 .message {
-  // text-align: center;
-  margin: 0 auto;
-}
-h1 {
   text-align: center;
+  margin: 0 auto;
+
+  img {
+    width: 300px;
+  }
+}
+
+h1 {
+  font-size: clamp(30px, 4vw, 50px);
+  font-family: "Cormorant";
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.wrap {
+  min-width: 800px;
 }
 .cart {
   @include m.flex-center;

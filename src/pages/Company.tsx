@@ -3,13 +3,19 @@ import axios from "axios"
 import type { WeatherAPI, WeatherData } from "../types/weather"
 import styles from './Company.module.scss'
 
+const API_KEY = import.meta.env.VITE_OPENWEATHER_KEY;
+const KAKAO_KEY = import.meta.env.VITE_KAKAOMAP_KEY;
+
 const Company = () => {
   // 훅 사용할때 타입스크립트 타입을 정의해 줄때 <>태그를 이용해 정의해준다
   const [weather, setWeather] = useState<WeatherData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [time, setTime] = useState<string>("")
-  const API_KEY = "8f9769b44b504d8c07c091258a07fd4e";
-  const KAKAO_KEY = "cc276c8e4982a4daa6075e4c1b7f6991";
+
+
+  if (!KAKAO_KEY || !API_KEY) {
+    return <p>환경변수가 설정되지 않았습니다</p>
+  }
 
   useEffect( () => {
     const updateTime = () => {
@@ -49,9 +55,14 @@ console.log(longitude)
           setError("위치 정보를 가져올 수 없습니다")
         }
         //카카오맵 가져오기 (자바스크립트에서 구현하고 있음)
+        if (document.getElementById('kakao-map-script')) return;
+
         const script = document.createElement("script");
+        script.id = 'kakao-map-script'
         script.src = `https://dapi.kakao.com/v2/maps/sdk.js?appkey=${KAKAO_KEY}&autoload=false`;
         // 스크립트 생성해서 src에 카카오디벨로퍼의 주소 복사해서 넣고 키값 변수 변경하고 autoload=false 넣어주기
+        script.async = true;
+        
         script.onload = () => {
           // 카카오맵 마커생성
           window.kakao.maps.load( () => {

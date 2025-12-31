@@ -18,18 +18,18 @@
   backdrop-filter: saturate(180%) blur(8px); 
   // 뒷배경 영역의 이미지의 채도를 증가-saturate(180%), 배경을 흐리게-blur(8px)
 
-  .logo {
-    font-weight: bold;
-    font-size: clamp(16px, 2.5vw, 25px);
-    // clamp(최소값, 선호값, 최대값) => 반응형을 대비하기 좋다
-    letter-spacing: 0.2px;
-    color: v.$text-dark;
-    padding: 5px;
-    @include m.respond(v.$bp-md) {
-      margin-left: 10px;
-    };
+  // .logo {
+  //   font-weight: bold;
+  //   font-size: clamp(16px, 2.5vw, 25px);
+  //   // clamp(최소값, 선호값, 최대값) => 반응형을 대비하기 좋다
+  //   letter-spacing: 0.2px;
+  //   color: v.$text-dark;
+  //   padding: 5px;
+  //   @include m.respond(v.$bp-md) {
+  //     margin-left: 10px;
+  //   };
+  // }
 
-  }
   .menuList {
     @include m.flex-center;
     gap: v.$gap;
@@ -45,9 +45,11 @@
       position: relative;
 
       &:hover {
-        background-color: rgba(0,0,0,0.04);
+        background-color: v.$sub-color;
+        color: v.$color-light;
         transform: translateY(-1px);
         border-radius: v.$radius;
+        padding: 8px 12px;
       }
     }
     .active {
@@ -62,7 +64,7 @@
         bottom: 1px;
         height: 2px;
         border-radius: 2px;
-        background-color: #333;
+        background-color: v.$main-color;
       }
     }
 

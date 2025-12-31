@@ -8,7 +8,7 @@ import CartCon from './pages/CartContext.tsx'
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <CartCon>
-      <BrowserRouter basename='/react-ts01'>
+      <BrowserRouter basename='/react_shopping'>
         <App />
       </BrowserRouter>
     </CartCon>

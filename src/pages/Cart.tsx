@@ -10,11 +10,12 @@ const Cart:React.FC = () => {
       <div className={styles.message}>
         <h1>장바구니</h1>
         <h3>선택된 상품이 없습니다</h3>
+        <img src="imgs/basket.svg" alt="카트이미지" />
       </div>
     )
   }
   return (
-    <>
+    <section className={styles.wrap}>
     <h1>장바구니</h1>
     <div className={styles.cart}>
       
@@ -43,7 +44,7 @@ const Cart:React.FC = () => {
         <button onClick={()=> clear()}>전체 삭제</button>
       </div>
     </div>
-  </>
+  </section>
   )
 }
 

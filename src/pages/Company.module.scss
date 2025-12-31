@@ -14,26 +14,15 @@
     text-align: center;
 
     h1 {
-      font-size: 4rem;
+      font-size: clamp(30px, 4vw, 50px);
       font-family: "Cormorant";
       margin-bottom: -10px;
-      // opacity: 0;
-      // transform: translateX(-300px);
-      // transition: all 0.5s ease;
     }
 
     p {
       font-size: 1rem;
       font-family: "serif";
-      // opacity: 0;
-      // transform: translateX(-300px);
-      //transition: all 0.8s ease;
     }
-
-    // .contactUs_text.on h1, .contactUs_text.on p {
-    //   opacity: 1;
-    //   transform: translateX(0);
-    // }
   }
 
   .contactUs_map {
